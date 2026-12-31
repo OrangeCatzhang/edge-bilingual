@@ -1,0 +1,8 @@
+{
+  "extensionName": {
+    "message": "行间译 · 网页双语翻译"
+  },
+  "extensionDescription": {
+    "message": "在每段原文下方显示译文，保留链接与排版。内置离线英译中模型，支持本机翻译和可选的 Azure Translator。"
+  }
+}

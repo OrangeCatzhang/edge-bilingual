@@ -1,0 +1,29 @@
+Bergamot Translator · 离线翻译运行库
+核验日期 2026-12-31
+
+扩展直接调用 npm 官方包 @browsermt/bergamot-translator 0.4.9 中的三个 worker 文件，文件内容未经修改。其余 npm 包文件和在线模型下载程序未随扩展分发。模型来源和许可证另见 models/SOURCE.txt。
+
+许可证为 Mozilla Public License 2.0，全文见本目录 LICENSE。
+可从以下上游链接获取对应的源代码、构建说明和许可文件。
+
+npm 发布记录
+https://registry.npmjs.org/@browsermt%2fbergamot-translator
+npm 发布归档
+https://registry.npmjs.org/@browsermt/bergamot-translator/-/bergamot-translator-0.4.9.tgz
+npm 发布记录中的源码提交
+https://github.com/browsermt/bergamot-translator/tree/8cc5d0495479c9ec56eafafd6bcd7fb5b929ca98
+上游 LICENSE
+https://raw.githubusercontent.com/browsermt/bergamot-translator/8cc5d0495479c9ec56eafafd6bcd7fb5b929ca98/LICENSE
+
+随包发布的 bergamot-translator-worker.js 将引擎版本标记为 v0.4.5+4917c11，对应的引擎源码及编译说明可从以下地址获得。
+https://github.com/browsermt/bergamot-translator/tree/4917c1124e394acd8deb78100b7c81a69999ffe8
+https://github.com/browsermt/bergamot-translator/blob/4917c1124e394acd8deb78100b7c81a69999ffe8/build-wasm.sh
+
+npm 归档的实际 SHA-512 与 npm registry 发布记录中的 dist.integrity 一致。
+sha512-bNuuCwM/JnsIYQCKXcYKFT4Qc5vLMoB8Nbvz8ReIgs7xzebK8Sa+R8iEK8mLvNBe/WaZ6zrPaUQilLsRT/ea8Q==
+
+扩展附带文件 SHA-256
+748b2418418a2ffc6e70721aeb10098d8e6fb589ea156b91f4ae8bc3490d8f7a  worker/bergamot-translator-worker.js
+95a2b58dd6773bf1b3f345d71f9149928b9f75f4ec9c9064c0b3e42c298671b2  worker/bergamot-translator-worker.wasm
+90257af9ee0758983501bdce77ca7ec168cd7360d4689298c20a81b0251d6b62  worker/translator-worker.js
+1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5  LICENSE

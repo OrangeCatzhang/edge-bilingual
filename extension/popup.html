@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>行间译</title>
+  <link href="popup.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <img src="icons/48.png" width="32" height="32" alt="">
+    <h1>行间译</h1>
+    <button id="settings" class="icon" title="翻译设置" aria-label="翻译设置" aria-expanded="false">
+      <svg viewBox="0 0 24 24"><path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2.3"/><circle cx="16" cy="17" r="2.3"/></svg>
+    </button>
+  </header>
+  <main id="reader">
+    <div class="langs">
+      <label>原文<select id="from" aria-label="原文语言"></select></label>
+      <button class="icon" id="swap" aria-label="交换语言" title="交换语言">
+        <svg viewBox="0 0 24 24"><path d="M4 8h16l-4-4M20 16H4l4 4"/></svg>
+      </button>
+      <label>译文<select id="to" aria-label="译文语言"></select></label>
+    </div>
+    <div class="sample" id="sample">
+      <span lang="en">The moon rises over the hills.</span>
+      <div>月亮在群山上方升起。</div>
+    </div>
+    <div id="info" role="status" aria-live="polite"></div>
+    <progress hidden id="progress" max="100" value="0"></progress>
+    <button class="primary" id="translate" disabled>翻译整页</button>
+    <button class="secondary" id="restore" hidden>恢复原文</button>
+    <footer><span id="engineName"></span><button id="configure" class="plain">切换引擎</button></footer>
+  </main>
+  <form id="prefs" hidden>
+    <label>翻译引擎<select id="engine">
+      <option value="auto">本机自动选择（推荐）</option>
+      <option value="local">Microsoft Edge 本机翻译</option>
+      <option value="offline">离线英译中 · 已内置</option>
+      <option value="azure">Microsoft Azure Translator</option>
+    </select></label>
+    <p id="localNote"></p>
+    <div id="azureFields" hidden>
+      <p>需使用国际版 Azure 资源。F0 每月免费 200 万字符，付费层会产生费用。<a target="_blank" rel="noreferrer" href="https://azure.microsoft.com/zh-cn/pricing/details/translator/">查看定价</a></p>
+      <label>密钥<input id="azureKey" type="password" autocomplete="off" placeholder="请输入 Translator 资源密钥" maxlength="256"></label>
+      <label>区域代码<input id="azureRegion" autocomplete="off" placeholder="Global 留空，区域资源如 eastasia" maxlength="50"></label>
+      <p>密钥仅在本次浏览器会话中保存。网页文字可能包含个人信息，启用自动翻译后也会发送新增内容。请勿翻译敏感页面。</p>
+      <label><input type="checkbox" id="consent"> 我同意将待译文字和验证信息发送至微软 Azure，仅用于翻译。</label>
+    </div>
+    <label class="toggle">自动翻译本页新增内容<input type="checkbox" id="live"><i></i></label>
+    <a href="https://github.com/OrangeCatzhang/edge-bilingual/blob/main/PRIVACY.md" rel="noreferrer" target="_blank">隐私政策</a>
+    <div id="saved" role="status"></div>
+    <button type="submit" class="primary">保存设置</button>
+    <button id="forget" class="plain" type="button" hidden>删除密钥和云端访问权限</button>
+  </form>
+  <script src="popup.js"></script>
+</body>
+</html>

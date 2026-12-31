@@ -1,0 +1,37 @@
+Mozilla Firefox Translations  |  英语 → 简体中文（en → zh-Hans）
+模型版本 2.0  |  获取及核验日期 2026-12-31
+
+随附的四个文件由 Mozilla Firefox Translations 项目发布，按原样分发，采用
+Mozilla Public License 2.0（MPL-2.0）。许可全文见同目录 MPL-2.0.txt。
+这些文件用于本机离线翻译。模型来自 Mozilla，独立于微软翻译服务。
+
+模型来源及许可声明
+https://github.com/mozilla/translations
+https://github.com/mozilla/firefox-translations-models/tree/main/models/base/enzh
+https://www.mozilla.org/MPL/2.0/
+
+Mozilla Remote Settings 的版本及校验清单
+https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-models/records?fromLang=en&toLang=zh-Hans
+
+以下文件均为上述清单中版本 2.0 的原始附件。各文件的字节数与 SHA-256
+已逐一对照清单中的 attachment.size 和 attachment.hash 核实。
+
+model.enzh.intgemm.alphas.bin
+42992955 bytes
+SHA-256  ce4486f728641a36269a245248dcb53405e76d96d9eba68dcb4172f29521e092
+https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/ff689b9c-0ab6-4562-bfa5-6902a94523bd.bin
+
+lex.50.50.enzh.s2t.bin
+6506248 bytes
+SHA-256  4a5e5827788060f1d718a8132b69440929387514a045796e9b77f935db68c055
+https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/3719cb80-29be-4a9d-b5c0-25500c95f822.bin
+
+srcvocab.enzh.spm
+806952 bytes
+SHA-256  bd9b65504acc6d9726dd281f7defc2adb7c2c22d0688fe2f84697de25197c8c5
+https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/57b4392b-58f1-448f-b968-857e99e1a501.spm
+
+trgvocab.enzh.spm
+772004 bytes
+SHA-256  aded6993c36e440284d11cec3f6b8aef9c0e43188a772d80be342a713adf223d
+https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/0c8d28e9-8bbd-4570-8cf6-1188fee24d2b.spm
